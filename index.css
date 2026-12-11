@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-slate-50 text-slate-800 antialiased}
+:focus-visible{@apply outline-2 outline-offset-2 outline-mint}
+.btn{@apply inline-flex items-center justify-center rounded-lg bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-600 disabled:opacity-50}
+.btn-alt{@apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium hover:bg-slate-100}
+.card{@apply rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200}
+.input{@apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm}
